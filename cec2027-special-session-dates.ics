@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CEC2027 Special Session//Evolutionary Computation for Planning Navigation and Autonomous Systems//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cec2027-ss-ecpnas-full-paper@daisondarlan.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:IEEE CEC 2027 full paper deadline (special session on EC for Planning\, Navigation and Autonomous Systems)
+DESCRIPTION:Submit through EDAS (https://edas.info/N35695) and choose the session title as research topic. https://daisondarlan.github.io/cec2027-autonomous-systems/
+END:VEVENT
+BEGIN:VEVENT
+UID:cec2027-ss-ecpnas-notification@daisondarlan.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:IEEE CEC 2027 paper acceptance notification
+END:VEVENT
+BEGIN:VEVENT
+UID:cec2027-ss-ecpnas-final@daisondarlan.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:IEEE CEC 2027 final paper submission and early registration
+END:VEVENT
+BEGIN:VEVENT
+UID:cec2027-ss-ecpnas-conference@daisondarlan.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270729
+SUMMARY:IEEE CEC 2027\, Edinburgh\, Scotland\, UK
+LOCATION:Edinburgh\, Scotland\, UK
+END:VEVENT
+END:VCALENDAR

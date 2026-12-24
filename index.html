@@ -88,11 +88,56 @@ footer{background:var(--sky);color:#cfdcee;font-size:14.5px}
 footer a{color:#fff}
 footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
 @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+/* Additions for the expanded session page */
+nav .navbtn{background:var(--haz);color:#fff;border-radius:5px;padding:6px 12px;font-weight:600}
+nav .navbtn:hover,nav .navbtn:focus-visible{box-shadow:none;filter:brightness(1.08)}
+.strip{background:var(--haz2);padding:16px max(5vw,16px)}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 28px}
+.strip .count{font-family:"Barlow Semi Condensed",sans-serif;font-size:21px;font-weight:600}
+.strip .count b{color:var(--haz);font-size:28px}
+.strip ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0;font-size:15px;color:var(--mute)}
+.strip ul b{color:var(--ink);font-weight:600}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.why div{border-top:3px solid var(--haz);padding-top:10px}
+.why b{font-family:"Barlow Semi Condensed",sans-serif;font-size:19px;display:block;margin-bottom:2px}
+.why p{font-size:15.5px;margin:0}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.why{grid-template-columns:1fr}}
+.prose p{max-width:75ch}
+.lists{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);margin-top:18px}
+.lists h3{margin-top:0}
+.lists ul{margin:0;padding-left:20px}
+.lists li{margin:3px 0}
+@media(max-width:760px){.lists{grid-template-columns:1fr}}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 48px;margin-top:10px}
+.groups h3{margin:0 0 4px;font-size:21px}
+.groups ul{list-style:none;padding:0;margin:0}
+.groups li{padding:8px 0 8px 22px;border-bottom:1px solid var(--line);position:relative}
+.groups li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:3px;background:var(--haz)}
+@media(max-width:760px){.groups{grid-template-columns:1fr}}
+.callout{margin-top:30px;border-left:4px solid var(--haz);background:var(--bg);padding:18px 22px;border-radius:0 8px 8px 0;max-width:980px}
+.callout h3{margin:0 0 6px}
+.callout ul{margin:6px 0 4px;padding-left:20px}
+.callout p{max-width:none}
+.orgs{border-top:1px solid var(--line)}
+.org{display:grid;grid-template-columns:3.2rem minmax(0,17rem) minmax(0,1fr);gap:16px 22px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.ini{width:3.2rem;height:3.2rem;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-family:"Barlow Semi Condensed",sans-serif;font-weight:600;font-size:18px}
+.org b{display:block;font-size:17.5px}
+.org .aff{font-size:15px;color:var(--mute)}
+.org a{font-size:14.5px;overflow-wrap:anywhere}
+.org details summary{cursor:pointer;font-weight:600;color:var(--ink);list-style-position:outside}
+.org details summary:focus-visible{outline:2px solid var(--haz);outline-offset:2px}
+.org details p{font-size:15.5px;margin:.5em 0 0;max-width:none}
+@media(max-width:760px){.org{grid-template-columns:3.2rem minmax(0,1fr)}.org details{grid-column:1/-1}}
+.closing{background:var(--sky);color:#fff;border-bottom:1px solid #2d4f7f}
+.closing h2{margin-bottom:.2em}
+.closing p{color:#d3e0f1}
 </style>
 </head>
 <body>
 
-<nav aria-label="Sections"><div class="wrap"><b>CEC 2027 Special Session</b><span class="links"><a href="#scope">Scope</a><a href="#topics">Topics</a><a href="#competition">Competition</a><a href="#submission">Submission</a><a href="#dates">Dates</a><a href="#organizers">Organizers</a><a href="https://ieeecec.org/2027">IEEE CEC 2027</a></span></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b>CEC 2027 Special Session</b><span class="links"><a href="#scope">Scope</a><a href="#topics">Topics</a><a href="#competition">Competition</a><a href="#submission">Submission</a><a href="#dates">Dates</a><a href="#organizers">Organizers</a><a class="navbtn" href="https://edas.info/N35695">Submit a paper</a></span></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
@@ -100,9 +145,9 @@ footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);ga
       <div class="eyebrow">IEEE Congress on Evolutionary Computation 2027 · Special session</div>
       <h1>Evolutionary Computation for Planning, Navigation and Autonomous Systems</h1>
       <p class="lead">Planning, navigation and decision-making in autonomous systems lead to optimization problems in which several objectives, physical constraints and changing environmental conditions have to be considered together. This special session brings together research on evolutionary computation for these problems, from methodological advances to practical applications.</p>
-      <p class="cta"><a class="btn" href="https://edas.info/N35695">Submit a paper</a><a class="btn ghost" href="https://daisondarlan.github.io/UAV-CEC2027/">Associated competition</a><a class="btn ghost" href="https://ieeecec.org/2027">IEEE CEC 2027</a></p>
+      <p class="cta"><a class="btn" href="https://edas.info/N35695">Submit a paper</a><a class="btn ghost" href="#topics">Explore the topics</a><a class="btn ghost" href="https://daisondarlan.github.io/UAV-CEC2027/">Associated competition</a></p>
     </div>
-    <div class="facts" aria-label="Key dates">
+    <div class="facts" aria-label="Key facts">
       <div><span class="num">25–28 Jul</span><span>2027 · conference</span></div>
       <div><span class="num">Edinburgh</span><span>Scotland, UK</span></div>
       <div><span class="num">28 Feb</span><span>2027 · full paper deadline</span></div>
@@ -111,32 +156,118 @@ footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);ga
   </div>
 </div></header>
 
-<section class="band" id="scope"><div class="wrap split">
-  <div>
-    <h2>Scope</h2>
-    <p>Examples include finding safe and efficient paths for unmanned aerial vehicles (UAVs), planning motions for autonomous ground and underwater vehicles, and allocating tasks among multiple robots. These applications provide a practical setting for studying evolutionary computation, in particular constrained, multiobjective and dynamic optimization.</p>
-  </div>
-  <div>
-    <p style="margin-top:0">Contributions on methodological advances and on practical applications are welcome, including evolutionary algorithms, swarm intelligence and approaches that combine evolutionary computation with machine learning or reinforcement learning. The session also encourages benchmark development and reproducible performance evaluation.</p>
-    <p>By bringing together work on different autonomous platforms, the session aims to identify common optimization challenges and to support the transfer of methods between application domains.</p>
-  </div>
-</div></section>
-
-<section class="band tint" id="topics"><div class="wrap">
-  <h2>Topics of interest</h2>
-  <p>Topics include, but are not limited to:</p>
-  <ul class="topics">
-    <li>Evolutionary and swarm-based methods for path, trajectory and motion planning</li>
-    <li>Optimization for UAVs, autonomous ground vehicles and underwater vehicles</li>
-    <li>Constrained, multiobjective, dynamic and robust optimization for autonomous systems</li>
-    <li>Multi-robot coordination, task allocation, swarm robotics and fleet management</li>
-    <li>Evolutionary approaches to vehicle routing and intelligent transportation</li>
-    <li>Learning-assisted evolutionary optimization, neuroevolution and evolutionary reinforcement learning</li>
-    <li>Benchmark development, comparative studies and practical implementations</li>
+<div class="strip" aria-label="Deadline"><div class="wrap">
+  <span class="count" id="countdown">Full paper deadline: Sunday 28 February 2027</span>
+  <ul>
+    <li><b>Notification</b> Wed 7 Apr 2027</li>
+    <li><b>Final paper</b> Sat 1 May 2027</li>
+    <li><b>Conference</b> Sun 25 – Wed 28 Jul 2027</li>
   </ul>
+</div></div>
+
+<section class="band" id="why"><div class="wrap">
+  <h2>Why submit to this session</h2>
+  <div class="why">
+    <div><b>Regular review</b><p>Special session papers are reviewed in the same way as regular IEEE CEC papers and are presented at the conference.</p></div>
+    <div><b>A focused audience</b><p>Work on aerial, ground, underwater and multi-robot systems is presented together, so authors meet the researchers working on related problems.</p></div>
+    <div><b>Shared benchmarks</b><p>Papers can report results on the static and dynamic UAV path-planning problems of the associated competition, which give a common basis for comparison.</p></div>
+    <div><b>A broad scope</b><p>Papers do not need to involve the competition. Methodological, application and benchmarking studies on any autonomous platform are welcome.</p></div>
+  </div>
 </div></section>
 
-<section class="band" id="competition"><div class="wrap">
+<section class="band tint" id="scope"><div class="wrap">
+  <h2>Scope</h2>
+  <div class="prose">
+    <p>Autonomous systems have to decide where to go, how to move and which tasks to take on, often in environments that are only partly known and that change over time. As optimization problems, these decisions usually involve several conflicting objectives, such as travel time, energy use and risk, together with constraints from vehicle dynamics, obstacles, regulations and communication. Candidate solutions are often evaluated by simulation, and the feasible region can be small, disconnected or moving.</p>
+    <p>Evolutionary computation suits many of these problems. Population-based search does not need gradients, can work with constrained and mixed representations, and can approximate a set of trade-off solutions in a single run, from which an operator or a higher-level planner can choose. A population also keeps diverse solutions that can be reused when the environment changes. At the same time, these problems raise open questions: how to maintain feasibility in narrow feasible regions, how to respond to changes within a limited evaluation budget, and how to compare methods fairly across platforms and scenarios.</p>
+    <p>This special session brings together researchers developing evolutionary computation methods for planning, navigation and autonomous systems. Contributions on methodological advances and on practical applications are welcome, including evolutionary algorithms, swarm intelligence and approaches that combine evolutionary computation with machine learning or reinforcement learning. The session also encourages benchmark development and reproducible performance evaluation. By bringing together work on different autonomous platforms, it aims to identify common optimization challenges and to support the transfer of methods between application domains.</p>
+  </div>
+  <div class="lists">
+    <div>
+      <h3>Methods of interest</h3>
+      <ul>
+        <li>Evolutionary algorithms and evolution strategies</li>
+        <li>Swarm intelligence, such as particle swarm and ant colony optimization</li>
+        <li>Evolutionary multi- and many-objective optimization</li>
+        <li>Constraint-handling techniques</li>
+        <li>Dynamic and robust evolutionary optimization</li>
+        <li>Surrogate-assisted and simulation-based optimization</li>
+        <li>Memetic and hybrid algorithms</li>
+        <li>Neuroevolution and evolutionary reinforcement learning</li>
+        <li>Learning-assisted and data-driven evolutionary optimization</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Application areas</h3>
+      <ul>
+        <li>Path and trajectory planning for UAVs</li>
+        <li>Motion planning for autonomous ground vehicles and mobile robots</li>
+        <li>Path planning for underwater and surface vehicles</li>
+        <li>Multi-robot task allocation and coordination</li>
+        <li>Swarm robotics and UAV swarms</li>
+        <li>Vehicle routing, delivery and logistics</li>
+        <li>Fleet management and intelligent transportation</li>
+        <li>Inspection, monitoring, and search and rescue missions</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="topics"><div class="wrap">
+  <h2>Topics of interest</h2>
+  <p>Topics include, but are not limited to, the following.</p>
+  <div class="groups">
+    <div>
+      <h3>Planning and navigation</h3>
+      <ul>
+        <li>Evolutionary and swarm-based path, trajectory and motion planning</li>
+        <li>Planning for UAVs, autonomous ground vehicles and underwater vehicles</li>
+        <li>Coverage, exploration and inspection planning</li>
+        <li>Online replanning in changing environments</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Optimization challenges</h3>
+      <ul>
+        <li>Constrained optimization and constraint handling for autonomous systems</li>
+        <li>Multi- and many-objective planning and decision-making</li>
+        <li>Dynamic optimization in changing environments</li>
+        <li>Robust optimization and optimization under uncertainty</li>
+        <li>Expensive and simulation-based evaluation</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Multi-robot systems and transportation</h3>
+      <ul>
+        <li>Multi-robot coordination and task allocation</li>
+        <li>Swarm robotics and fleet management</li>
+        <li>Evolutionary approaches to vehicle routing and intelligent transportation</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Learning and evaluation</h3>
+      <ul>
+        <li>Learning-assisted evolutionary optimization</li>
+        <li>Neuroevolution and evolutionary reinforcement learning for control and navigation</li>
+        <li>Benchmark development and comparative studies</li>
+        <li>Practical implementations and real-world case studies</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">
+    <h3>Benchmarks and reproducible evaluation</h3>
+    <p>Results are hard to compare across papers when each study uses its own scenarios, evaluation budgets and performance measures. The session particularly welcomes papers that, for example,</p>
+    <ul>
+      <li>propose benchmark problems whose properties, such as constraints, conflicting objectives or environmental changes, are documented and controllable;</li>
+      <li>study performance measures and evaluation protocols for constrained, multiobjective or dynamic problems;</li>
+      <li>report results on shared benchmarks and release code or problem instances so that experiments can be repeated.</li>
+    </ul>
+    <p>The static and dynamic UAV path-planning problems of the <a href="https://daisondarlan.github.io/UAV-CEC2027/">associated competition</a> are one such benchmark and are publicly available as a MATLAB/PlatEMO package.</p>
+  </div>
+  <p class="cap" style="margin-top:16px">Not sure whether your work fits? Please contact the organizers at <a href="mailto:darlan.daison@knu.ac.kr">darlan.daison@knu.ac.kr</a>.</p>
+</div></section>
+
+<section class="band tint" id="competition"><div class="wrap">
   <h2>Special session and competition</h2>
   <p>The session is organized together with the IEEE CEC 2027 competition on <a href="https://daisondarlan.github.io/UAV-CEC2027/">Multiobjective Optimization for UAV Path Planning: Static and Dynamic Challenges</a>. The competition is decided separately by the Competition Chair; the decision is expected by 30 December 2026.</p>
   <div class="rules">
@@ -147,48 +278,87 @@ footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);ga
   <p class="cta" style="margin-top:0"><a class="btn dark" href="https://daisondarlan.github.io/UAV-CEC2027/">Competition website</a></p>
 </div></section>
 
-<section class="band tint" id="submission"><div class="wrap">
+<section class="band" id="submission"><div class="wrap">
   <h2>Paper submission</h2>
   <ol class="steps">
-    <li><b>Prepare the paper</b>Follow the paper format and author instructions on the <a href="https://ieeecec.org/2027">IEEE CEC 2027 website</a>.</li>
+    <li><b>Prepare the paper</b>Full papers have up to 8 pages and follow the <a href="https://ieeecec.org/2027/initial-paper-submission-instructions">initial paper submission instructions</a> of IEEE CEC 2027.</li>
     <li><b>Submit through EDAS</b>Use the IEEE CEC 2027 submission system at <a href="https://edas.info/N35695">edas.info/N35695</a>.</li>
     <li><b>Choose this session</b>Select “Evolutionary Computation for Planning, Navigation and Autonomous Systems” from the list of research topics.</li>
     <li><b>Review</b>Special session papers are reviewed in the same way as regular conference papers.</li>
   </ol>
+  <p class="cap">Short papers and other submission categories are described in the conference's <a href="https://ieeecec.org/2027/authors/call-for-papers">call for papers</a>.</p>
 </div></section>
 
-<section class="band" id="dates"><div class="wrap">
+<section class="band tint" id="dates"><div class="wrap">
   <h2>Important dates</h2>
   <div class="dates">
-    <div><time>28 Feb 2027</time><span>Full paper submission deadline (no extension)</span></div>
-    <div><time>7 Apr 2027</time><span>Paper acceptance notification</span></div>
-    <div><time>1 May 2027</time><span>Final paper submission and early registration</span></div>
-    <div><time>25–28 Jul 2027</time><span>IEEE CEC 2027, Edinburgh, Scotland, UK</span></div>
+    <div><time datetime="2027-02-28">28 Feb 2027</time><span>Sunday · Full paper submission deadline (no extension)</span></div>
+    <div><time datetime="2027-04-07">7 Apr 2027</time><span>Wednesday · Paper acceptance notification</span></div>
+    <div><time datetime="2027-05-01">1 May 2027</time><span>Saturday · Final paper submission and early registration</span></div>
+    <div><time datetime="2027-07-25">25–28 Jul 2027</time><span>Sunday to Wednesday · IEEE CEC 2027, Edinburgh, Scotland, UK</span></div>
   </div>
-  <p class="cap" style="margin-top:14px">Dates are set by IEEE CEC 2027. Deadlines for other submission types and further details are given on the <a href="https://ieeecec.org/2027">conference website</a>. The dates of the associated competition are given on the <a href="https://daisondarlan.github.io/UAV-CEC2027/#dates">competition website</a>.</p>
+  <p class="cta" style="margin-top:18px"><a class="btn dark" href="cec2027-special-session-dates.ics" download>Add the dates to your calendar</a></p>
+  <p class="cap">Dates are set by IEEE CEC 2027; please check the <a href="https://ieeecec.org/2027">conference website</a> for updates and for other submission categories. The dates of the associated competition are given on the <a href="https://daisondarlan.github.io/UAV-CEC2027/#dates">competition website</a>.</p>
 </div></section>
 
-<section class="band tint" id="organizers"><div class="wrap">
+<section class="band" id="organizers"><div class="wrap">
   <h2>Organizers</h2>
-  <div class="people">
-    <div><b>Daison Darlan</b>Three Major Convergence Research Institute, Kyungpook National University, Korea<br><a href="mailto:darlan.daison@knu.ac.kr">darlan.daison@knu.ac.kr</a></div>
-    <div><b>Adeyinka P. Adedigba</b>School of Artificial Intelligence, Kyungpook National University, Korea<br><a href="mailto:yinkpeace@gmail.com">yinkpeace@gmail.com</a></div>
-    <div><b>Oladayo S. Ajani</b>School of Artificial Intelligence, Kyungpook National University, Korea<br><a href="mailto:oladayosolomon@gmail.com">oladayosolomon@gmail.com</a></div>
-    <div><b>Rammohan Mallipeddi</b>School of Artificial Intelligence and School of Electronics Engineering, Kyungpook National University, Korea<br><a href="mailto:mallipeddi@knu.ac.kr">mallipeddi@knu.ac.kr</a></div>
-    <div><b>Ponnuthurai Nagaratnam Suganthan</b>KINDI Center for Computing Research, Qatar University, Qatar<br><a href="mailto:p.n.suganthan@gmail.com">p.n.suganthan@gmail.com</a></div>
+  <div class="orgs">
+    <div class="org">
+      <span class="ini" aria-hidden="true">DD</span>
+      <div><b>Daison Darlan</b><span class="aff">Three Major Convergence Research Institute, Kyungpook National University, Korea</span><br><a href="mailto:darlan.daison@knu.ac.kr">darlan.daison@knu.ac.kr</a></div>
+      <details><summary>Biography</summary><p>Daison Darlan is a postdoctoral researcher at the Three Major Convergence Research Institute, Kyungpook National University (KNU), Republic of Korea, and a member of the Evolutionary Computation and Intelligent Systems (ECIS) Laboratory. He received the B.Tech. degree in Aerospace Engineering from Amity University, India, in 2021 and the integrated M.S.–Ph.D. degree in Artificial Intelligence from KNU in 2026. His research interests include evolutionary multiobjective optimization, adaptive search, reinforcement learning and neuro-inspired computation. He is the first author of the static UAV path planning benchmark and the subsequent work on domain-specific evolutionary operators published in <i>Swarm and Evolutionary Computation</i>, and has developed experience-guided evolutionary search methods for UAV path planning. His work also includes open-source benchmark implementations and reproducible algorithm evaluation. He received the KINGS Academic Scholarship (2022–2024) and the G-KNU Academic Scholarship (2025).</p></details>
+    </div>
+    <div class="org">
+      <span class="ini" aria-hidden="true">AA</span>
+      <div><b>Adeyinka P. Adedigba</b><span class="aff">School of Artificial Intelligence, Kyungpook National University, Korea</span><br><a href="mailto:yinkpeace@gmail.com">yinkpeace@gmail.com</a></div>
+      <details><summary>Biography</summary><p>Adeyinka P. Adedigba is a postdoctoral researcher at the School of Artificial Intelligence, KNU. He received the B.Eng. degree in Electrical and Electronics Engineering from the Federal University of Technology, Minna, Nigeria, in 2015, the M.Sc. degree (with distinction) from the University of Ibadan in 2022, and the Ph.D. degree in Artificial Intelligence from KNU in 2026. His research interests include cooperative coevolution, multi-robot task allocation and scheduling, evolutionary multiobjective optimization, explainable AI and robotics. His work includes a cooperative coevolutionary genetic algorithm for multi-robot scheduling in Antarctica, published in <i>Swarm and Evolutionary Computation</i>, and multiobjective counterfactual explanation generation in <i>Engineering Applications of Artificial Intelligence</i>. He has participated in funded engineering research projects in Nigeria and received the BK21 FOUR Graduate Innovation Project Grand Prize at KNU in 2026. He is a member of IEEE.</p></details>
+    </div>
+    <div class="org">
+      <span class="ini" aria-hidden="true">OA</span>
+      <div><b>Oladayo S. Ajani</b><span class="aff">School of Artificial Intelligence, Kyungpook National University, Korea</span><br><a href="mailto:oladayosolomon@gmail.com">oladayosolomon@gmail.com</a></div>
+      <details><summary>Biography</summary><p>Oladayo S. Ajani is a research professor affiliated with the School of Artificial Intelligence, KNU. He received the bachelor's degree in Computer Engineering from the Federal University of Technology, Minna, Nigeria, in 2015 and the master's degree in Mechatronics and Robotics Engineering from Egypt-Japan University of Science and Technology, Egypt, in 2020, and the Ph.D. degree from KNU in 2024. His research focuses on evolutionary multiobjective optimization, neuroevolution, reinforcement learning, surrogate-assisted search and the analysis of high-dimensional fitness landscapes. He is the first author of work on deep reinforcement learning as multiobjective optimization benchmarks, prediction-guided multiobjective reinforcement learning, and surrogate-assisted multiobjective covariance matrix adaptation evolution strategies. His recent work includes intrinsic dimension estimation in multiobjective landscapes and dimensionality reduction for neuroevolution, presented at GECCO 2026. He is also a co-author of the published static UAV path planning benchmark and related evolutionary algorithms.</p></details>
+    </div>
+    <div class="org">
+      <span class="ini" aria-hidden="true">RM</span>
+      <div><b>Rammohan Mallipeddi</b><span class="aff">School of Artificial Intelligence and School of Electronics Engineering, Kyungpook National University, Korea</span><br><a href="mailto:mallipeddi@knu.ac.kr">mallipeddi@knu.ac.kr</a></div>
+      <details><summary>Biography</summary><p>Rammohan Mallipeddi (Senior Member, IEEE) is a full professor at the School of Artificial Intelligence and the School of Electronics Engineering, KNU, where he leads the ECIS Laboratory. He received the master's and Ph.D. degrees in Computer Control and Automation from Nanyang Technological University (NTU), Singapore, in 2007 and 2010, respectively. He held research appointments at NTU and KNU before joining the KNU faculty in 2012. His research covers evolutionary computation, single- and multiobjective optimization, constraint handling, machine learning, deep learning, robotics and intelligent control systems. He has served as an associate editor for <i>IEEE Transactions on Systems, Man, and Cybernetics: Systems</i>, <i>Swarm and Evolutionary Computation</i>, <i>Information Sciences</i>, <i>Engineering Applications of Artificial Intelligence</i>, and <i>Computers and Electrical Engineering</i>. His contributions to competition benchmarking include the CEC 2010 constrained real-parameter optimization technical report and co-organization of CEC 2017 and 2018 numerical optimization competitions.</p></details>
+    </div>
+    <div class="org">
+      <span class="ini" aria-hidden="true">PNS</span>
+      <div><b>Ponnuthurai Nagaratnam Suganthan</b><span class="aff">KINDI Center for Computing Research, Qatar University, Qatar</span><br><a href="mailto:p.n.suganthan@gmail.com">p.n.suganthan@gmail.com</a></div>
+      <details><summary>Biography</summary><p>Ponnuthurai Nagaratnam Suganthan (Fellow, IEEE) is a research professor at the KINDI Center for Computing Research, Qatar University. He studied Electrical and Information Engineering at the University of Cambridge, United Kingdom, and held academic appointments at the University of Queensland and NTU before joining Qatar University in 2022. He is a founding co-editor-in-chief of <i>Swarm and Evolutionary Computation</i> and has held associate editorships for <i>IEEE Transactions on Evolutionary Computation</i>, <i>IEEE Transactions on Cybernetics</i>, <i>IEEE Transactions on Systems, Man, and Cybernetics: Systems</i>, <i>Applied Soft Computing</i>, <i>Neurocomputing</i>, <i>Information Sciences</i> and <i>Pattern Recognition</i>. His research encompasses swarm and evolutionary algorithms, pattern recognition, deep learning and machine learning applications. He was recognized as a Highly Cited Researcher in computer science annually from 2015 to 2023, served as General Chair of IEEE SSCI 2013 and as an elected member of the IEEE CIS Administrative Committee (2014–2016), and was an IEEE CIS Distinguished Lecturer (2018–2021). He has extensive experience developing benchmark suites and organizing CEC numerical optimization competitions, including the 2025 constrained single- and multiobjective competition.</p></details>
+    </div>
   </div>
   <p class="cap" style="margin-top:18px">For questions about the session, please contact Daison Darlan (<a href="mailto:darlan.daison@knu.ac.kr">darlan.daison@knu.ac.kr</a>).</p>
+</div></section>
+
+<section class="band closing"><div class="wrap">
+  <h2>Submit your paper by 28 February 2027</h2>
+  <p>In EDAS, choose “Evolutionary Computation for Planning, Navigation and Autonomous Systems” as the research topic.</p>
+  <p class="cta"><a class="btn" href="https://edas.info/N35695">Submit a paper</a><a class="btn ghost" href="mailto:darlan.daison@knu.ac.kr">Contact the organizers</a></p>
 </div></section>
 
 <footer class="band"><div class="wrap cols">
   <div>
     <p style="margin-top:0"><b style="color:#fff">IEEE Congress on Evolutionary Computation 2027</b><br>25–28 July 2027, Edinburgh, Scotland, UK</p>
-    <p><a href="https://ieeecec.org/2027">Conference website</a> · <a href="https://edas.info/N35695">Paper submission (EDAS)</a></p>
+    <p><a href="https://ieeecec.org/2027">Conference website</a> · <a href="https://ieeecec.org/2027/authors/call-for-papers">Call for papers</a> · <a href="https://edas.info/N35695">Paper submission (EDAS)</a></p>
   </div>
   <div>
     <p style="margin-top:0"><b style="color:#fff">Associated competition.</b> <a href="https://daisondarlan.github.io/UAV-CEC2027/">Multiobjective Optimization for UAV Path Planning: Static and Dynamic Challenges</a></p>
+    <p><a href="#top">Back to top</a></p>
   </div>
 </div></footer>
 
+<script>
+(function(){
+  var el=document.getElementById('countdown'); if(!el) return;
+  var deadline=new Date(2027,1,28,23,59,59);           // end of 28 February 2027, local time
+  var days=Math.ceil((deadline-new Date())/86400000);
+  if(days>1){el.innerHTML='<b>'+days+' days</b> to the full paper deadline, Sunday 28 February 2027';}
+  else if(days===1){el.innerHTML='<b>Last day</b> for full paper submission: Sunday 28 February 2027';}
+  else{el.textContent='The full paper deadline (28 February 2027) has passed.';}
+})();
+</script>
 </body>
 </html>

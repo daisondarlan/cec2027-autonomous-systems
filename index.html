@@ -109,11 +109,6 @@ nav .navbtn:hover,nav .navbtn:focus-visible{box-shadow:none;filter:brightness(1.
 @media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.why{grid-template-columns:1fr}}
 .prose p{max-width:75ch}
-.lists{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);margin-top:18px}
-.lists h3{margin-top:0}
-.lists ul{margin:0;padding-left:20px}
-.lists li{margin:3px 0}
-@media(max-width:760px){.lists{grid-template-columns:1fr}}
 .groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 48px;margin-top:10px}
 .groups h3{margin:0 0 4px;font-size:21px}
 .groups ul{list-style:none;padding:0;margin:0}
@@ -185,36 +180,7 @@ nav .navbtn:hover,nav .navbtn:focus-visible{box-shadow:none;filter:brightness(1.
   <div class="prose">
     <p>Autonomous systems have to decide where to go, how to move and which tasks to take on, often in environments that are only partly known and that change over time. As optimization problems, these decisions usually involve several conflicting objectives, such as travel time, energy use and risk, together with constraints from vehicle dynamics, obstacles, regulations and communication. Candidate solutions are often evaluated by simulation, and the feasible region can be small, disconnected or moving.</p>
     <p>Evolutionary computation suits many of these problems. Population-based search does not need gradients, can work with constrained and mixed representations, and can approximate a set of trade-off solutions in a single run, from which an operator or a higher-level planner can choose. A population also keeps diverse solutions that can be reused when the environment changes. At the same time, these problems raise open questions: how to maintain feasibility in narrow feasible regions, how to respond to changes within a limited evaluation budget, and how to compare methods fairly across platforms and scenarios.</p>
-    <p>This special session brings together researchers developing evolutionary computation methods for planning, navigation and autonomous systems. Contributions on methodological advances and on practical applications are welcome, including evolutionary algorithms, swarm intelligence and approaches that combine evolutionary computation with machine learning or reinforcement learning. The session also encourages benchmark development and reproducible performance evaluation. By bringing together work on different autonomous platforms, it aims to identify common optimization challenges and to support the transfer of methods between application domains.</p>
-  </div>
-  <div class="lists">
-    <div>
-      <h3>Methods of interest</h3>
-      <ul>
-        <li>Evolutionary algorithms and evolution strategies</li>
-        <li>Swarm intelligence, such as particle swarm and ant colony optimization</li>
-        <li>Evolutionary multi- and many-objective optimization</li>
-        <li>Constraint-handling techniques</li>
-        <li>Dynamic and robust evolutionary optimization</li>
-        <li>Surrogate-assisted and simulation-based optimization</li>
-        <li>Memetic and hybrid algorithms</li>
-        <li>Neuroevolution and evolutionary reinforcement learning</li>
-        <li>Learning-assisted and data-driven evolutionary optimization</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Application areas</h3>
-      <ul>
-        <li>Path and trajectory planning for UAVs</li>
-        <li>Motion planning for autonomous ground vehicles and mobile robots</li>
-        <li>Path planning for underwater and surface vehicles</li>
-        <li>Multi-robot task allocation and coordination</li>
-        <li>Swarm robotics and UAV swarms</li>
-        <li>Vehicle routing, delivery and logistics</li>
-        <li>Fleet management and intelligent transportation</li>
-        <li>Inspection, monitoring, and search and rescue missions</li>
-      </ul>
-    </div>
+    <p>This special session brings together methodological and applied work on these problems across aerial, ground, underwater and multi-robot systems. It also encourages benchmark development and reproducible performance evaluation, with the aim of identifying common optimization challenges and supporting the transfer of methods between application domains.</p>
   </div>
 </div></section>
 
@@ -225,35 +191,33 @@ nav .navbtn:hover,nav .navbtn:focus-visible{box-shadow:none;filter:brightness(1.
     <div>
       <h3>Planning and navigation</h3>
       <ul>
-        <li>Evolutionary and swarm-based path, trajectory and motion planning</li>
-        <li>Planning for UAVs, autonomous ground vehicles and underwater vehicles</li>
-        <li>Coverage, exploration and inspection planning</li>
-        <li>Online replanning in changing environments</li>
+        <li>Evolutionary and swarm-based path, trajectory and motion planning for aerial, ground, surface and underwater vehicles</li>
+        <li>Coverage, exploration, inspection, and search and rescue missions</li>
+        <li>Online replanning and adaptation to environmental changes</li>
       </ul>
     </div>
     <div>
       <h3>Optimization challenges</h3>
       <ul>
-        <li>Constrained optimization and constraint handling for autonomous systems</li>
+        <li>Constrained optimization and constraint handling</li>
         <li>Multi- and many-objective planning and decision-making</li>
-        <li>Dynamic optimization in changing environments</li>
-        <li>Robust optimization and optimization under uncertainty</li>
-        <li>Expensive and simulation-based evaluation</li>
+        <li>Dynamic and robust optimization under uncertainty</li>
+        <li>Expensive and simulation-based evaluation, including surrogate-assisted optimization</li>
       </ul>
     </div>
     <div>
       <h3>Multi-robot systems and transportation</h3>
       <ul>
         <li>Multi-robot coordination and task allocation</li>
-        <li>Swarm robotics and fleet management</li>
-        <li>Evolutionary approaches to vehicle routing and intelligent transportation</li>
+        <li>Swarm robotics, UAV swarms and fleet management</li>
+        <li>Vehicle routing, delivery and intelligent transportation</li>
       </ul>
     </div>
     <div>
-      <h3>Learning and evaluation</h3>
+      <h3>Methods, learning and evaluation</h3>
       <ul>
-        <li>Learning-assisted evolutionary optimization</li>
-        <li>Neuroevolution and evolutionary reinforcement learning for control and navigation</li>
+        <li>Evolutionary algorithms, evolution strategies, particle swarm and ant colony optimization, memetic and hybrid algorithms</li>
+        <li>Learning-assisted evolutionary optimization, neuroevolution and evolutionary reinforcement learning</li>
         <li>Benchmark development and comparative studies</li>
         <li>Practical implementations and real-world case studies</li>
       </ul>
